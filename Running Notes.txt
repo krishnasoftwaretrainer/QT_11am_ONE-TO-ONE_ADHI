@@ -352,3 +352,67 @@ else
 Body; FBS;
 }
 
+4.Nested-if():
+------------
+Syntax:
+-----
+if(Condition) //Outer Condition True True False
+{//Entry
+if(Condition) //Inner Condition True False 
+{
+Body;
+}
+else //Inner
+{
+Body; FBS
+}
+else //Outer
+{
+Body; FBS
+}
+}//Exit 
+
+switch:Comparison
+Switch is another form of else-if.
+T/F:
+Syntax:
+-----
+switch(Comparison)
+{
+case 1:
+{
+Body; TBS;
+break;
+}
+case 2:
+{
+Body; TBS;
+break;
+}
+case 3:
+{
+Body; TBS;
+break;
+}
+default:
+{
+Body; FBS;
+}
+
+Loop:
+----
+A.Counted Loop 
+for(InitialValue;Condition;Increment/Decrement)
+{
+Body;
+}
+ 
+B.Infinite Loop 
+while
+Syntax:
+-------
+InitialValue;
+while(true)
+{
+Body;
+}
