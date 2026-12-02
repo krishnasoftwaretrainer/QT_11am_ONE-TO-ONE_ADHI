@@ -416,3 +416,70 @@ while(true)
 {
 Body;
 }
+--------
+InitialValue;
+while(Condition)
+{
+Body;
+Increment/Decrement;
+}
+Entry Control:
+for()
+while()
+
+Exit Control:
+do-while()
+Syntax:
+--------
+InitialValue;
+do 
+{
+Body;
+Increment/Decrement;
+}while();
+
+Nested For Loop:
+---------Patterns 
+for() Outer Loop[Rows] 
+{
+for() Inner Loop[Columns
+{
+Body;
+}
+}
+
+1	2	3	4	5
+1	2	3	4	5
+1	2	3	4	5
+1	2	3	4	5
+1	2	3	4	5
+
+for(let i=2;i<=6;i++)
+{
+   for(let j=1;j<=5;j++)
+    {
+        console.log("Hi"); //println
+    }
+}
+
+for(let i=1;i<=5;i++) Outer Loop[Rows] 
+{
+for(let j=1;j<=5;j++) Inner Loop[Columns
+{
+Body;
+}
+}
+declare var process: any;
+ process.stdout.write(i+"   "); 
+
+print
+println->Console.log 
+
+
+3.Jumping Statements:
+------------
+break; Permanently stops the execution.
+A 'break' statement can only be used within an enclosing iteration[loop] or switch statement.
+
+continue; Skips/Stop the current iteration.
+A 'continue' statement can only be used within an enclosing iteration[loop] statement.
