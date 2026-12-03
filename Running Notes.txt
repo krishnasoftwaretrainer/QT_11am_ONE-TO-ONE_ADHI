@@ -483,3 +483,37 @@ A 'break' statement can only be used within an enclosing iteration[loop] or swit
 
 continue; Skips/Stop the current iteration.
 A 'continue' statement can only be used within an enclosing iteration[loop] statement.
+
+Non-Primitive DataTypes:
+----------------
+Arrays and Strings:
+------
+Array:An array is collection of elements of same datatype or different type values.
+
+Normal Variable at a time can hold only single value, when ever we have the new value it will replace by old value.
+
+Array variable at a time can hold multiple values.
+
+Syntax:
+Keyword VariableName:datatype=[Value1,value2,..];
+let shtno:number=[100,101,102,103];
+let sname:string=['dssd','dff','etrt'];
+let sresult:boolean=[true,false,true];
+let sdetails:any=[345,'Krishna',true];
+
+In arrays the values are stored by using Index values.
+Index always starts from 0 and n-1.
+let sdetails:any=[345,'Krishna',true];
+		sdetails[0]=345
+		sdetails[1]='Krishna'
+		sdetails[2]=true
+		
+let v1:number=100;
+let v2:number=101;
+let v3:number=102;
+let v4:number=103;
+
+Array Types:
+-------
+1.Single or One Dimension Array:SR MC or MR SC 
+2.Two or Double Dimension Array:MR MC 
