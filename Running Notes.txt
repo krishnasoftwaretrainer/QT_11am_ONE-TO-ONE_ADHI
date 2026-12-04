@@ -517,3 +517,16 @@ Array Types:
 -------
 1.Single or One Dimension Array:SR MC or MR SC 
 2.Two or Double Dimension Array:MR MC 
+
+String:Collection of characters.
+Declaration and Initialization of String:
+------
+Syntax: Keyword VariableName:datatype="Value";
+let sname:string;
+sname="Krishna";
+
+3Ways we can declare the Strings 
+1.Double Quotes:""
+2.Single Quotes: ''
+3.Backticks: ``
+
