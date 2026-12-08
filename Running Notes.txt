@@ -530,3 +530,136 @@ sname="Krishna";
 2.Single Quotes: ''
 3.Backticks: ``
 
+Basic Concepts:
+OOPS Concepts:
+Re-Usability:WORA and WORMT:
+Methods 
+Inheritance
+Polymorphism
+Readability:Class and Objects
+{
+Body;
+}
+{
+Body;
+}
+Security:Data Abstraction and Encapsulation
+
+4 Pilers of OOPS Concepts:
+--------
+1.Inheritance
+2.Polymorphism
+3.Data Abstraction
+4.Encapsulation
+
+Class and Object:
+-------
+Template:Pre-define:Virtuality:11am to 1pm 
+Object:Reality:Trainer and Student
+
+Fruit:	Vehicle		Mobile 
+Mango	Car 
+Banana 
+
+Syntax:
+-----
+class classname
+{
+Method1() Static and Instance/Non-Static
+{
+Body;
+}
+Method2
+{
+Body;
+}
+}
+Object:Non-Static
+ClassName:Static
+2Types:
+------
+Pre-Defined:Authors
+User-Defined:Programmer or Developer or SDET 
+Function:Without Class Call 
+Syntax:
+---
+function functionname()
+{
+Body;
+}
+calfunction();
+
+With Parameters
+Without Parameters
+Static Input
+Dynamic Input
+
+Method:
+------
+Block of Code/Script
+Working for specific purpose
+Syntax:
+-----
+class classname
+{
+Accessspecifier MethodName1():ReturnType
+{
+Body;
+}
+Accessspecifier MethodName2():ReturnType
+{
+Body;
+}
+}
+}
+
+Object Creation:
+-------
+Keyword objname=new classname();
+let cal=new Calculator();
+
+Accessspecifier:Access/ReUse 
+public:
+Inside Class
+Outside Class
+Parent and Child 
+ 
+private:
+Only Inside Class 
+
+protected:
+Inside Class
+Parent and Child
+
+4Types we can declare userdefine methods:
+---------------
+1.Without Parameters and Without ReturnType
+2.Without Parameters and With ReturnType
+3.With Parameters and Without ReturnType
+4.With Parameters and With ReturnType 
+
+Calling Function
+Called Function
+
+Constractures in JS/TS:
+-------------------
+constructore 
+browserconfig()  //Method
+{
+Script();
+}
+class clasname
+{
+constructor()  //Method
+{
+Script();
+}
+}
+browserconfig()
+validlogin()
+
+browserconfig()
+invalidlogin()
+
+browserconfig()
+blanklogin()
