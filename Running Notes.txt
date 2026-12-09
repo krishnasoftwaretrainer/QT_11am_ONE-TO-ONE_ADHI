@@ -663,3 +663,57 @@ invalidlogin()
 
 browserconfig()
 blanklogin()
+
+4 Pillers of OOPS Concepts:
+----------------
+Inheritance:Child class acquires the properties from parent class.
+WORM 
+
+Browser Config:Class1:TC1-->Parent
+Browser Config:Class2:TC2
+Browser Config:Class3:TC3
+
+class2 extends class1 
+class3 extends class1
+
+Is-A: Car Is-A Vehicle, Mango Is-A Fruit
+
+Types of Inheritance:
+------------
+1.Single Level:One Child ->One Parent
+2.Multi Level
+3.Hierarchical
+4.Multiple
+5.Hybrid
+
+child extends parent1
+
+1st:Parent and Child:Same Folder and Same File
+2nd:Parent and Child:Same Folder and Different Files
+3rs:Parent and Child:Diff Folder and Diff File 
+
+
+
+C1->M1 
+C2->M1 
+
+f1.ts class1->M1
+c1->Object,c1.M1 
+ 
+f2.ts class2->M2 
+c1->Object,c1.M1->Method ReUse 
+c2->Object,c2.M2->USe 
+
+c2 extends c1 
+c2->Object,c2.M1,c2.M2->Re USe 
+
+c3 extends c1 
+c3->Object,c3.M1,c3.M3->Re USe 
+
+Multiple:Single child inherites the properties from more than one parent.
+Not possible.
+child1 extends parent1,parent2 
+child1 implements parent1,parent2 
+class:Normal Class 
+interface:Interface Class 
+
