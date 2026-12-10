@@ -717,3 +717,66 @@ child1 implements parent1,parent2
 class:Normal Class 
 interface:Interface Class 
 
+Polymorphism:
+------------
+Poly+Morphism=Many Forms 
+1.Static/CompileTime:Method OverLoading
+2.Dynamic/RunTime:Method OverRiding
+
+add->10+20, 1+2+3, 
+Method name should be same but different in parameters 
+
+with parameters add(a,b) add(10,20)
+without parameters
+
+Optional parameters:?
+
+Parent and Child:
+Child class overrides[replace] the parent properties.
+
+Parent Business:Kirana Shop 
+Child Business:Super Market
+
+RBI:Parent:Rules:5% 
+SBI:Child1:Loan:Interest Rate:6%
+HDFC:Child2:Loan:Interest Rate:7%
+
+TRAI:
+JIO Voda Airtel 
+
+Data Abstraction:Security
+-----------------2M
+abstract:Un-Implementation 
+interface
+
+Parent:
+RateOfIntrest:No Implementation[Security]
+BankTimings:9am to 5pm:Implementation
+
+abstract method:Security level:0 to 100%
+0% 100% 50%
+
+interface:Un-Implementation[100%]
+
+Implementation:With method body.
+Un-Implementation:Without method body 
+
+FrontEnd:Visible:Parent:What BackEnd:Hiding:Child:How  
+
+Making Call:What How 
+Tab
+ATM 
+
+In Parent Level only just declare the methods/no implementation.
+In Child level the same method implements it.
+
+RBI:RateOfIntrest:
+SBI:RateOfIntrest:
+HDFC:RateOfIntrest:
+
+Teacher Student:10
+Inheritance
+OverRiding
+Abstraction
+
+
