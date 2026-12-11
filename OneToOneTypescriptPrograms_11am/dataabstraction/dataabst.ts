@@ -5,7 +5,12 @@
     banktimings()
     {
         console.log("Bank Timings: 9 AM to 5 PM");
-    }
+    } 
+    
+}
+
+class abc
+{
     
 }
 

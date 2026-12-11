@@ -779,4 +779,77 @@ Inheritance
 OverRiding
 Abstraction
 
+Interface:
+--------
+1.100% of Data Abstraction
+2.Multiple Inheritance
+Single child inherites the features/properties from more than one parent.
+
+->One normal child class extends only one normal parent class.
+->One normal child class implements one or more interface parent classes.
+ 
+
+Syntax:
+------
+interface interfacename  //Parent
+{
+Un-Implemented Methods;
+}
+class classname implements interfacename //Child
+{
+Parent Implemented Methods;
+}
+
+Normal Child extends the Normal Parent
+Normal child implements the Interface Parent
+
+
+Encapsulation:
+------------
+private htno=123;
+
+Data Abstraction:Providing the Security for Implementation.
+Hiding the Implementation.
+
+Encapsulation:Providing the Security for data.
+Hiding the Data.
+
+Data:
+
+Krishna 
+
+SBI:Folder 
+class SBIbankcustomer1 10k->Debit
+accnum:private->Class Level 
+balance:private:SBI 
+loans:private 
+
+class SBIEmploye1->
+
+class SBIbankcustomer2
+
+getter and setter 
+
+Exception Handling:
+--------------
+CompileTime/Syntax Errors: 
+RunTime/Exceptions:
+
+Upload:pdf <200mb 
+P1:pdf 150mb->Yes 
+P2:pdf 210mb->NO-->break[Without Exception Handling] 
+				continue[With Exception Handling]
+P3:pdf 170mb->NO 
+P4:pdf 180mb->NO 
+
+1Uplo 4Fail
+3Up 1Fail >200mb 
+
+10TC:CI 3, 7	1	2	3F	4	5	6	7F	8	9	10 
+WOE:2P 3F 
+WE:8P 2F[3,7]
+
+try:
+catch:
+finally
 
