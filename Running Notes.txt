@@ -853,3 +853,55 @@ try:
 catch:
 finally
 
+
+
+Class:
+Object
+Function:+ Direct 
+Method:static Instance + Class Object
+Constructor
+
+OOPS
+10:5M
+class Calculator
+{
+let a=10;
+constructor()
+{
+*
+}
+Accessspecifier MethodName():ReturnType
+public addition(let a):string
+{
+let a=20;
+return name;
+}
+
+
+static Method1()
+{
+this.a;
++
+Action;
+}
+Method2()
+{
+-
+Action;
+}
+}
+let objname=new classname();
+let cal=new calculator();
+cal.sub();
+calculator.add();
+calculator.a;
+cal.a;
+
+OOPS:
+Inheritance: 
+Polymorphism:MOL MOR 
+Data Abstraction:abstract interface
+Encapsulation
+
+
+tsc dynamicinput.ts --types node
