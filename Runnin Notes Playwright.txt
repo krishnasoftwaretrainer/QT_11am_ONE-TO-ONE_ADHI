@@ -1,0 +1,97 @@
+Playwright:Automation Testing Tool
+Write Automation Script
+Run Automation Script[Playwright Tool]
+Analysis Result or Reports
+
+npx playwright install: Using to install playwright browsers:Chromium WebKit Firefox
+
+Config.ts or CLI[Command Line Interface]
+Which Browser:3Browsers 
+Which File:All Files  
+Which Mode:HeadLess 
+Parallel/Sequential:Parallel 
+Running 6 tests using 4 workers
+
+npx playwright test 
+npx playwright show-report
+
+Page Fixtures:
+------------
+Pre-Steps
+Browser Open 
+Profile Select
+Tab Open 
+URL Enter 
+Browser Close 
+Post 
+
+before hooks:
+browser:Chrome 
+context:Profile
+page:Tab
+after hooks 
+
+Head Less All Tests 
+Headed All Tests 
+
+
+50Tests:Parallel
+Workers:5:1 2 3 4 5
+		  7	8 9 6 10
+		  11
+Running 9 tests using 4 workers
+
+npm init playwright@latest
+npx playwright test
+npx playwright test --headed
+npx playwright test --workers=2
+npx playwright test --project='firefox' --headed
+npx playwright test sample.spec.ts --project='firefox' --headed
+npx playwright test --grep "has title"  example.spec.ts --project='firefox' --headed
+npx playwright show-report
+
+npx playwright codegen 
+
+npx playwright codegen https://www.opencart.com/index.php?route=account/login
+
+CLI:Command Line Interface
+Configuration.ts 
+
+1st: npx playwright test
+Parallel Mode:true  
+Headless Mode:true  
+All Browsers:true 
+
+2nd: npx playwright test --headed
+Parallel Mode:true  
+Headless Mode:false   
+All Browsers:true
+
+3rd
+Parallel Mode:false  
+Headless Mode:false   
+All Browsers:true
+
+4th
+Parallel Mode:false  
+Headless Mode:false   
+All Browsers:false
+Specific Browser:Chromium
+
+5th
+Parallel Mode:false  
+Headless Mode:false   
+All Browsers:false
+Specific Browser:Chromium
+Specfic File 
+
+Is playwright supports mobile app testing:NO 
+but it supports for mobile view.
+
+CodeGen:Code  Generation
+Record or generate playwright script
+Page.pause()
+page.WaitforTimeOut(2000)
+
+Test timeout of 30000ms exceeded.
+Test timeout of 10000ms exceeded.
