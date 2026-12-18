@@ -95,3 +95,47 @@ page.WaitforTimeOut(2000)
 
 Test timeout of 30000ms exceeded.
 Test timeout of 10000ms exceeded.
+
+Web Elements and Web Locators in Playwright:
+----------------------------------------
+Web App: Web Page:Web Elements:Actions:Manual or Automation
+-----------
+Text:Read 
+TextBox:Enter Text 
+TextArea:Enter Text 
+Buttons:Click
+Links:Click
+RadioButtons:Click/Check
+CheckBox:Click/Check
+DropDown:Select
+ListBox:Select
+
+One Web App contains one or more web pages.
+One Web Page contains one or more web elements.
+
+Web Locators:Using to find the web elements.
+I.Built-In:From Playwright
+1.page.getByRole():Role: Name:
+2.page.getByText()
+3.page.getByLabel()
+4.page.getByPlaceholder()
+5.page.getByAltText()
+6.page.getByTitle()
+7.page.getByTestId()
+
+II.Generic:CSS Selector XPath
+
+DOM Page:Document Object Model Page:HTML Page 
+
+FrontEnd Page:
+.html: Hyper Text Markup Language
+HTML Tags:Open<html> and Close</html>
+Attributes=Values 
+ 
+.css: Cascading Style Sheets
+.js .java .ts .
+
+Browser Actions[Playwright Methods/Functions]:Open Close Enter Scroll Screenshot Video Forward Backward Refresh Wait Title getURL  etc.. 
+
+WebElement Actions[Playwright Methods/Functions]:DOM 
+First find WebElement then perform Actions.
