@@ -84,7 +84,7 @@ test('getByTitle', async ({ page }) => {
   await page.waitForTimeout(3000);
 });
 
-test.only('getByTestID', async ({ page }) => {
+test('getByTestID', async ({ page }) => {
   await page.goto('https://www.emirates.com/in/english/book/?utm_source'); //Open
   const logo=page.getByTestId('combobox_Departure airport');
   await expect(logo).toBeVisible();
@@ -119,3 +119,34 @@ await usernamelocator.type('Krishna');
   await usernamelocator.pressSequentially('secret_sauce',{ delay: 100 });
   await page.waitForTimeout(3000);
 });
+
+//CSS Selector
+
+test('CSS Selector', async ({ page }) => {
+  await page.goto('https://www.saucedemo.com/'); //Open
+   
+  const username=page.locator('#user-name');  //ID Value
+  await username.fill('sdkjfdskj');
+
+  const password=page.locator('.input_error.form_input'); //class value
+  await password.last().fill('dvhghg');
+
+  //const login=page.locator('input'); //tag name: 3elements
+  const login=page.locator('[data-test="login-button"]'); //attribute="Value"
+  await login.last().click();
+  await page.waitForTimeout(3000);
+});
+
+test.only('XPath', async ({ page }) => {
+  await page.goto('https://www.saucedemo.com/'); //Open
+   
+ const login=page.locator('xpath=/html/body/div/div/div[2]/div[1]/div/div/form/input');
+ // const login=page.locator('//input[@id="login-button"]');
+ await login.first().click();
+  await page.waitForTimeout(3000);
+});
+
+
+
+
+
