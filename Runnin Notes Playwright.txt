@@ -123,19 +123,165 @@ I.Built-In:From Playwright
 6.page.getByTitle()
 7.page.getByTestId()
 
-II.Generic:CSS Selector XPath
+Generic:Third Party 
+CSS Selector and XPath
 
-DOM Page:Document Object Model Page:HTML Page 
+DOM:Document Object Model:HTML Code 
+Tags:OPen<> and Close</>  
+Attribute="Value"
 
-FrontEnd Page:
-.html: Hyper Text Markup Language
-HTML Tags:Open<html> and Close</html>
-Attributes=Values 
- 
-.css: Cascading Style Sheets
-.js .java .ts .
+Title Verification
+URL Verification
 
-Browser Actions[Playwright Methods/Functions]:Open Close Enter Scroll Screenshot Video Forward Backward Refresh Wait Title getURL  etc.. 
+Assertions:
+Hard:1 2 3 4 5:1P 1F  
+Soft:1 2 3 4 5:1F 4P 
 
-WebElement Actions[Playwright Methods/Functions]:DOM 
-First find WebElement then perform Actions.
+first()
+nth(1)
+last()
+
+CSS Selector:
+XPath:
+
+1.Absolute: /
+/html/body/div/div/div[2]/div[1]/div/div/form/div[2]/input
+/html/body/div/div/div[2]/div[1]/div/div/form/input
+
+2.Relative: //
+Syntax: //tagname[@atrribute="Value"]
+=========================
+
+Built-In:Krishna krishna
+Generic:
+
+element handling: first() last nth(index) nth(2)
+
+5:1 2 3 4 5
+
+
+Generic Locators:
+----------
+1.CSS Selector:ID Class Tag Attribute 
+2.XPath:
+
+Absolute XPath: /
+/html/body/div/div/div[2]/div[1]/div/div/form/input
+
+/html/body/div/div/div[2]/div[1]/div/div/form/input
+
+Relative XPath: //
+Syntax: //tagname[@attribute="Value"]
+		//input[@id="login-button"]
+		
+		//*[@id="login-button"]
+
+DropDowns:selectOption:
+Index 
+Label
+Value
+
+Assertions:
+-------
+Locators/Element:isVisible()
+expect:
+
+Scrolling or Scroll the Web Page:
+----------------
+Auto Scrolling
+
+Vertical:
+Up to Down 
+Down to Up 
+Top[Home] to Bottom[End] 
+
+Horizontal 
+Left to Right 
+Right to Left
+
+Mouse:wheel 
+KeyBoard:press
+
+Browser Navigations:
+-----------------
+goto
+back
+forward 
+reload 
+
+Screenshots:
+-----------
+Script:
+Visible Page 
+Full Page 
+Specific Element
+
+Config.ts:LastPage
+
+Video Recording:
+--------------
+on off retain on failure first retry 
+
+Web Tables:
+---------
+Table: <table> 
+Header: <thead> 
+Rows:	<tr>
+Columns:<th> 
+</th>
+</tr>
+</thead>
+
+Table
+Body:<tbody> 
+Rows: <tr>
+Columns: <td>
+</td>
+</tr>
+</tbody>
+</table>
+
+CRUD:Create/Insert Retrieve/Read/Select Update/Modify Delete 
+
+Count Operations:
+---------------
+Header Rows and Columns
+Body Rows and Columns
+
+Read Data from WebTable:
+Row and Specific Column
+Row and All Columns
+
+Specific Row and Specific Column
+Specific Row and All Columns
+All Rows and Specific Column
+All Rows and All Columns 
+
+Page Fixtures:Default 50Scripts:5 
+Before Hooks:
+Browser:Chrome / Chromium
+Context:Profile /Isolation Browser
+Page:New Tab / First Tab 
+
+Enter URL:goto('https://demoqa.com/webtables');
+After Hooks: 
+Close Page 
+Close Context
+
+allTextContents():Visible + Hidden Data:Object[] 
+innerText():Visible Data :[]
+textContent():Single Value 
+
+Nested for loop:Rows and Columns 
+1-7: 1:1 1:2 1:3 1:4 
+2-7: 2:1 2:2 2:3
+3-7: 3:1 3:2 3:3
+
+1:1 1:2...1:8 1:9 ..1:21
+
+1
+1	2	3	4	5	6	7
+2	
+1	2	3	4	5	6	7
+3
+1	2	3	4	5	6	7

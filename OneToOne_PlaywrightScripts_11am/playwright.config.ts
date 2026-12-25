@@ -33,7 +33,11 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
     // screenshot:'off',
     //screenshot:'on',
-    screenshot:'only-on-failure',
+    //screenshot:'only-on-failure',
+    //video:'off',
+    //video:'on',
+    //video:'retain-on-failure',
+    //video: 'on-first-retry',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     //trace: 'on-first-retry',
