@@ -12,7 +12,8 @@ import { defineConfig, devices } from '@playwright/test';
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  testDir: './tests',
+  //testDir: './tests',
+  //testDir: './datadriven',
   /* Run tests in files in parallel */
   // fullyParallel: true,
   fullyParallel: false,
@@ -21,6 +22,7 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   retries: process.env.CI ? 2 : 0,
+  //timeout: 20 * 1000,
   /* Opt out of parallel tests on CI. */
   // workers: process.env.CI ? 1 : undefined,
    //workers: process.env.CI ? 1 : 3,

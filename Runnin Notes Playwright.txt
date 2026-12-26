@@ -285,3 +285,21 @@ Nested for loop:Rows and Columns
 1	2	3	4	5	6	7
 3
 1	2	3	4	5	6	7
+
+Alerts:
+--------
+Simple Alert:OK: Accept 
+Confirmation Alert:OK Cancel:Accept Dismiss
+Prompt Alert:Enter Text:OK Cancel:Accept Dismiss
+
+Page Fixtures:
+-------------
+
+Pre-Conditions:Before Hooks 
+browser:Chrome Chromium Firefox
+context:Profile[Isolation Browser]
+page:New Tab or First Tab 
+=======================
+Post-Conditions: After Hooks 
+page.close();
+context.close();
