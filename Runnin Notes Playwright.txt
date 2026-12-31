@@ -303,3 +303,49 @@ page:New Tab or First Tab
 Post-Conditions: After Hooks 
 page.close();
 context.close();
+
+Basic Concepts:Locators 
+Advanced Concepts:
+FrameWorks:
+1.Test Runner:
+2.Data Driven FrameWork
+3.POM 
+
+Regression Testing:
+
+Hybrid:URL+TestData+Locators+Actions
+Environment File[.env]
+External Files[JSON,Excel,CSV]:Data Driven
+POM:Locators+Actions
+
+Data Driven:
+----------
+JSON:JavaScript Object Notion:InBuilt 
+[
+{
+"Key":"Value,
+"Key":"Value,
+},
+"Key":"Value,
+"Key":"Value,
+},
+"Key":"Value,
+"Key":"Value,
+}, 
+]
+
+Hybrid
+BDD Cucumber
+API 
+CI/CD
+
+URL+TestData+Locators+Actions
+
+Data-Driven:
+
+Project:
+Domain:E-Commerce 
+App Name:SwagLabs
+End-To-End Testing:
+
+Amazon:Search Register Login Cart Address Payment Track Logout 

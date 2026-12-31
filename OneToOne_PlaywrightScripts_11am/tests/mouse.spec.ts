@@ -9,31 +9,20 @@ test('Clicks', async ({page})=>{
      await page.locator('#rightClickBtn').click({button:'right'});
      await page.waitForTimeout(3000);
      await page.locator('//button[text()="Click Me"]').click();
-     await page.waitForTimeout(3000);
+     await page.waitForTimeout(3000); //Hard or Manual Wait
 });
 
-test('Moue Move', async ({page})=>{
-
-     await page.goto('https://demoqa.com/dragabble'); 
-
-     const dragme=page.locator('#dragBox'); 
-
-     await page.mouse.down(); 
-await page.waitForTimeout(3000);
-     await page.mouse.move(0, 400);
-
-     await page.waitForTimeout(3000);
-});
 
 test('Drag and Drop', async ({page})=>{
 
      await page.goto('https://demoqa.com/droppable'); 
 
-     const source=await page.locator('#draggable').first();
-    const target=await page.locator('#droppable').first();
+     const source=page.locator('#draggable').first();
+    const target=page.locator('#droppable').first();
     
     await source.dragTo(target);
     await page.waitForTimeout(3000);
+    
 });
 
 test.only('Mouse Hover', async ({page})=>{

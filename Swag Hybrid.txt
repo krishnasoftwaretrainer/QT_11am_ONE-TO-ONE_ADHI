@@ -1,0 +1,182 @@
+TestData/loginData.json
+
+{
+  "url": "https://www.saucedemo.com/",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+
+
+===============================
+loginpage_locators.ts
+
+import { Page, Locator } from '@playwright/test';
+
+export class LoginPage {
+
+  page: Page;
+  uname: Locator;
+  pswd: Locator;
+  loginButton: Locator;
+
+  constructor(page: Page) {
+    this.page = page;
+
+    this.uname = page.locator('#user-name');
+    this.pswd = page.locator('#password');
+    this.loginButton = page.locator('#login-button');
+  }
+
+  async enterApplicationUrl(swagurl: string) {
+    await this.page.goto(swagurl);
+  }
+
+  async loginToApplication(username: string, password: string) {
+    await this.uname.fill(username);
+    await this.pswd.fill(password);
+    await this.loginButton.click();
+  }
+}
+=============================
+login.spec.ts
+
+Now the important change is here.
+
+import { test } from '@playwright/test';
+import { LoginPage } from '../Pageobjects_Locators/loginpage_locators';
+import { AddtoCartPage } from '../Pageobjects_Locators/addtocart';
+
+import loginData from '../TestData/loginData.json';
+
+test('Login Scenario', async ({ page }) => {
+
+  const loginPageInstance = new LoginPage(page);
+  const cartPageInstance = new AddtoCartPage(page);
+
+  await loginPageInstance.enterApplicationUrl(
+    loginData.url
+  );
+
+  await loginPageInstance.loginToApplication(
+    loginData.username,
+    loginData.password
+  );
+
+  await page.pause();
+
+  await cartPageInstance.addProductToCart();
+});
+
+
+===========================
+{
+  "login": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+
+  "yourInfo": {
+    "firstName": "Krishna",
+    "lastName": "Trainer",
+    "zipCode": "500001"
+  }
+}
+
+===========================
+
+ yourinfo.ts
+
+import { Page, Locator } from '@playwright/test';
+
+export class YourInfo {
+
+  page: Page;
+  firstName: Locator;
+  lastName: Locator;
+  zipCode: Locator;
+  continueButton: Locator;
+
+  constructor(page: Page) {
+    this.page = page;
+
+    this.firstName = page.locator('#first-name');
+    this.lastName = page.locator('#last-name');
+    this.zipCode = page.locator('#postal-code');
+    this.continueButton = page.locator('#continue');
+  }
+
+  async enterInformation(
+    fname: string,
+    lname: string,
+    zipcode: string
+  ) {
+    await this.firstName.fill(fname);
+    await this.lastName.fill(lname);
+    await this.zipCode.fill(zipcode);
+    await this.continueButton.click();
+  }
+}
+===================
+
+E2E.spec.ts ************
+
+import { test } from '@playwright/test';
+
+import { LoginPage } from '../POM/LoginPageLocators.ts';
+import { HomePage } from '../POM/Homepage.ts';
+import { YourCartPage } from '../POM/yourcart.ts';
+import { YourInfo } from '../POM/yourinfo.ts';
+import { OrderConfirmation } from '../POM/OrderConfirmation.ts';
+import { Overview } from '../POM/finish.ts';
+
+import testData from '../TestData/testData.json';
+
+test('E2E Scenario 1', async ({ page }) => {
+
+  const loginPageInstance = new LoginPage(page);
+
+  await loginPageInstance.openApplication();
+
+  await loginPageInstance.loginToApplication(
+    testData.login.username,
+    testData.login.password
+  );
+
+  await page.waitForTimeout(1000);
+
+  const homePageInstance = new HomePage(page);
+
+  await homePageInstance.addProductToCart();
+
+  await page.waitForTimeout(1000);
+
+  const yourCartPageInstance = new YourCartPage(page);
+
+  await yourCartPageInstance.checkout();
+
+  await page.waitForTimeout(1000);
+
+  const yourInfoInstance = new YourInfo(page);
+
+  await yourInfoInstance.enterInformation(
+    testData.yourInfo.firstName,
+    testData.yourInfo.lastName,
+    testData.yourInfo.zipCode
+  );
+
+//Finish 
+const OverviewInstance=new Overview();
+OverviewInstance.finishOrder();
+
+//Back to Home
+const OrderConfirmationInstance=new OrderConfirmation();
+OrderConfirmationInstance.verifyConfirmation();
+OrderConfirmationInstance.backToHome();
+
+//Logout
+const logoutPageInstance = new LogoutPage(page);
+await logoutPageInstance.openMenu();
+await logoutPageInstance.logout();
+
+await page.waitForTimeout(1000);
+});
